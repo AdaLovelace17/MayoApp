@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">RahaApp</string>
+    <string name="select_wilaya">Select Your Wilaya</string>
+    <string name="default_web_client_id">755902621957-40e019rfnvmeiias2viign4cq8ehkgfa.apps.googleusercontent.com</string>
+</resources>
