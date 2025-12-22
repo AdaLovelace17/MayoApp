@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="341.0" prefWidth="600.0" styleClass="bg" stylesheets="@WelcomeViewPage.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="application.ViewPackage.WelcomeViewPageController">
+   <children>
+      <ImageView fitHeight="606.0" fitWidth="374.0" layoutX="114.0" layoutY="-147.0" opacity="0.84" pickOnBounds="true" preserveRatio="true" rotate="-90.0">
+         <image>
+            <Image url="@../../images/9c631777fd39c8a927d470c27cd005a2.jpg" />
+         </image>
+      </ImageView>
+      <Button fx:id="startButton" layoutX="222.0" layoutY="204.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" mnemonicParsing="false" onAction="#onStartButtonClick" prefHeight="32.0" prefWidth="155.0" style="-fx-background-color: white;" styleClass="StartButton" stylesheets="@WelcomeViewPage.css" text="Start" textFill="#000fde">
+         <font>
+            <Font name="Ebrima Bold" size="12.0" />
+         </font>
+      </Button>
+      <Text fill="WHITE" layoutX="63.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="&quot;Learning a new language is not just about words—it's about unlocking new worlds, connections, and opportunities. Welcome to your journey of discovery!&quot;" textAlignment="CENTER" wrappingWidth="473.59899711608887" />
+      <Text fill="#00c3ff" layoutX="19.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Welcome to" />
+      <Text fill="#00c3ff" layoutX="37.0" layoutY="59.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MAYO">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="40.0" />
+         </font>
+      </Text>
+      <Text fill="#00c3ff" layoutX="64.0" layoutY="72.0" strokeType="OUTSIDE" strokeWidth="0.0" text="English school App" />
+      <ImageView fitHeight="57.0" fitWidth="64.0" layoutX="529.0" layoutY="267.0" pickOnBounds="true" preserveRatio="true" visible="false">
+         <image>
+            <Image url="@../../images/Blue-Book-Transparent-Images.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>

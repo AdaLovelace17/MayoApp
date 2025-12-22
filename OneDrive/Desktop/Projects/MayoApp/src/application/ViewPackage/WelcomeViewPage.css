@@ -1,0 +1,17 @@
+.StartButton{
+	-fx-background-color:#1765b3;
+}
+
+.bg{
+	-fx-background-color:#ffffff;
+}
+.StartButton:focused {
+       -fx-background-color:#0394d2; /* Table background */
+        -fx-cursor: hand;
+}
+
+/* Remove hover effect */
+.StartButton:hover {
+      -fx-background-color:#0394d2; /* Table background */
+       -fx-cursor: hand;
+}

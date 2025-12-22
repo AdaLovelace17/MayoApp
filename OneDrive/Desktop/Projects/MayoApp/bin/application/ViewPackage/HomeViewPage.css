@@ -1,0 +1,66 @@
+.SideBar{
+	    -fx-background-color: linear-gradient(to top, #6eafe4, lightblue);	
+	
+}
+
+.buttons{
+		-fx-background-color: rgb(0, 128, 192);
+		-fx-background-radius: 0; /* Removes rounded corners */
+    	-fx-border-radius: 0; /* Optional: Removes border radius if any */
+    	 -fx-cursor: hand;
+
+}
+
+/* Style for the text of table cells */
+.table-view .table-cell {
+	-fx-background-color: lightblue;
+    -fx-text-fill:#15003d; /* Dark gray text for the cells */
+}
+
+
+.table-view .column-header-background {
+    -fx-background-color: rgb(0, 128, 192); /* Header background */
+}
+
+.table-view {
+}
+
+ .table-row-cell > .column-header-background {
+   -fx-background-color: white;
+    -fx-border-width: 1px;
+    -fx-border-style: solid;    /* Make sure it's a solid line */
+     -fx-border-color: #edefff; /* Ensures no borders interfere */
+      -fx-font-weight: bold;  
+    -fx-font-size: 14px;  
+}
+
+.table-row-cell:focused {
+    -fx-background-color: rgb(0, 128, 192);
+    -fx-cursor: hand;
+    -fx-background-insets: 0;
+    -fx-background-radius: 0;
+    -fx-border-color: transparent; /* Ensures no borders interfere */
+}
+
+
+.table-view .column-header .label {  
+    -fx-text-fill: white;  
+    -fx-font-weight: bold;  
+    -fx-font-size: 14px;  
+    
+}  
+
+
+
+.buttons:focused {
+       -fx-background-color:#0394d2; /* Table background */
+        -fx-cursor: hand;
+}
+
+/* Remove hover effect */
+.buttons:hover {
+      -fx-background-color:#0394d2; /* Table background */
+       -fx-cursor: hand;
+}
+
+
